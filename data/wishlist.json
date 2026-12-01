@@ -2,10 +2,60 @@
   "user": "lfkdsk",
   "type": "wish",
   "label": "想看",
-  "total_declared": 363,
-  "fetched": 361,
-  "fetched_at": "2026-11-24T05:45:23+0000",
+  "total_declared": 355,
+  "fetched": 353,
+  "fetched_at": "2026-12-01T10:24:33+0000",
   "movies": [
+    {
+      "id": "1306664",
+      "cid": "4997909755",
+      "title": "共同警备区",
+      "aka": [
+        "공동경비구역 JSA",
+        "JSA安全地带(港)",
+        "共同警戒区JSA(台)"
+      ],
+      "url": "https://movie.douban.com/subject/1306664/",
+      "cover": "data/posters/1306664.jpg",
+      "year": "2000",
+      "mark_date": "2026-11-25",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "韩国"
+      ],
+      "genres": [
+        "剧情",
+        "战争"
+      ],
+      "languages": [
+        "韩语",
+        "英语",
+        "德语"
+      ],
+      "runtime": "110分钟",
+      "intro_raw": "2000-09-09(韩国) / 李英爱 / 李炳宪 / 宋康昊 / 申河均 / 金太祐 / 赫伯特·乌利齐 / 克里斯托夫·霍夫里希特 / 李汉伟 / 奇周峯 / 陈泰贤 / 韩国 / 朴赞郁 / 110分钟 / 共同警备区 / 剧情 / 战争 / 金炫锡 Hyeon-seok Kim / 李无影 Mu-yeong Lee / 郑成山 Sung-san Jung / 朴赞郁 Chan-wook Park / 朴相彦 Sang-yeon Park / 韩语 / 英语 / 德语",
+      "people": [
+        "李英爱",
+        "李炳宪",
+        "宋康昊",
+        "申河均",
+        "金太祐",
+        "赫伯特·乌利齐",
+        "克里斯托夫·霍夫里希特",
+        "李汉伟",
+        "奇周峯",
+        "陈泰贤",
+        "朴赞郁",
+        "共同警备区",
+        "金炫锡 Hyeon-seok Kim",
+        "李无影 Mu-yeong Lee",
+        "郑成山 Sung-san Jung",
+        "朴赞郁 Chan-wook Park",
+        "朴相彦 Sang-yeon Park"
+      ],
+      "cover_remote": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p1603485241.jpg"
+    },
     {
       "id": "36150763",
       "cid": "4980838761",
@@ -1122,101 +1172,6 @@
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934748119.jpg"
     },
     {
-      "id": "36808876",
-      "cid": "4922571509",
-      "title": "奥德赛",
-      "aka": [
-        "The Odyssey"
-      ],
-      "url": "https://movie.douban.com/subject/36808876/",
-      "cover": "data/posters/36808876.jpg",
-      "year": "2026",
-      "mark_date": "2026-08-18",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "美国",
-        "加拿大",
-        "冰岛",
-        "新西兰",
-        "英国"
-      ],
-      "genres": [
-        "动作",
-        "历史",
-        "奇幻",
-        "冒险"
-      ],
-      "languages": [
-        "英语",
-        "希腊语"
-      ],
-      "runtime": "173分钟",
-      "intro_raw": "2026-07-16(中国香港) / 2026-07-17(美国) / 2026-08-14(中国大陆) / 马特·达蒙 / 汤姆·霍兰德 / 安妮·海瑟薇 / 罗伯特·帕丁森 / 查理兹·塞隆 / 赞达亚 / 萨曼莎·莫顿 / 约翰·雷吉扎莫 / 露皮塔·尼永奥 / 艾利奥特·佩吉 / 美国 / 加拿大 / 冰岛 / 新西兰 / 摩洛哥 / 英国 / 克里斯托弗·诺兰 / 2026-07-15 / 173分钟 / 奥德赛 / 动作 / 历史 / 奇幻 / 冒险 / 克里斯托弗·诺兰 Christopher Nolan / 英语 / 希腊语",
-      "people": [
-        "马特·达蒙",
-        "汤姆·霍兰德",
-        "安妮·海瑟薇",
-        "罗伯特·帕丁森",
-        "查理兹·塞隆",
-        "赞达亚",
-        "萨曼莎·莫顿",
-        "约翰·雷吉扎莫",
-        "露皮塔·尼永奥",
-        "艾利奥特·佩吉",
-        "摩洛哥",
-        "克里斯托弗·诺兰",
-        "奥德赛",
-        "克里斯托弗·诺兰 Christopher Nolan"
-      ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933569626.jpg"
-    },
-    {
-      "id": "35811064",
-      "cid": "4922571487",
-      "title": "欢迎来龙餐馆",
-      "aka": [
-        "Once Upon a Time in the Middle East"
-      ],
-      "url": "https://movie.douban.com/subject/35811064/",
-      "cover": "data/posters/35811064.jpg",
-      "year": "2026",
-      "mark_date": "2026-08-18",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "中国大陆"
-      ],
-      "genres": [
-        "剧情",
-        "战争"
-      ],
-      "languages": [
-        "汉语普通话",
-        "阿拉伯语",
-        "英语"
-      ],
-      "runtime": "140分钟",
-      "intro_raw": "2026-08-11(中国大陆) / 沈腾 / 蒋奇明 / 奥马尔·谢里夫 / 李治廷 / 谢里夫·萨比 / 艾哈迈德·塞利姆 / 法鲁克·穆罕穆德 / 拉塞尔·希利 / 奈拉·阿克西姆 / 卡尔玛·哈齐姆 / 中国大陆 / 文牧野 / 2026-08-08 16:20 / 140分钟 / 剧情 / 战争 / 文牧野 Muye Wen / 郎群力 Qunli Lang / 钟伟 Wei Zhong / 汉语普通话 / 阿拉伯语 / 英语",
-      "people": [
-        "沈腾",
-        "蒋奇明",
-        "奥马尔·谢里夫",
-        "李治廷",
-        "谢里夫·萨比",
-        "艾哈迈德·塞利姆",
-        "法鲁克·穆罕穆德",
-        "拉塞尔·希利",
-        "奈拉·阿克西姆",
-        "卡尔玛·哈齐姆",
-        "文牧野",
-        "文牧野 Muye Wen",
-        "郎群力 Qunli Lang",
-        "钟伟 Wei Zhong"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935109312.jpg"
-    },
-    {
       "id": "4066206",
       "cid": "4922489642",
       "title": "全城热恋",
@@ -2119,7 +2074,7 @@
         "齐藤浩史 Hiroshi Saitô",
         "东野圭吾 Keigo Higashino"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2511434383.jpg"
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2511428554.jpg"
     },
     {
       "id": "27040737",
@@ -2912,12 +2867,13 @@
         "汉语普通话"
       ],
       "runtime": "99分钟",
-      "intro_raw": "2024-01-18(圣丹斯电影节) / 2024-02-17(柏林电影节) / 2025-09-12(中国大陆) / 祖峰 / 郭柯宇 / 孙浠伦 / 林沐然 / 中国大陆 / 丹麦 / 林见捷 / 99分钟 / 剧情 / 悬疑 / 家庭 / 林见捷 Jianjie Lin / 汉语普通话",
+      "intro_raw": "2024-01-18(圣丹斯电影节) / 2024-02-17(柏林电影节) / 2025-09-12(中国大陆) / 祖峰 / 郭柯宇 / 孙浠伦 / 林沐然 / 朱珠 / 中国大陆 / 丹麦 / 林见捷 / 99分钟 / 剧情 / 悬疑 / 家庭 / 林见捷 Jianjie Lin / 汉语普通话",
       "people": [
         "祖峰",
         "郭柯宇",
         "孙浠伦",
         "林沐然",
+        "朱珠",
         "林见捷",
         "林见捷 Jianjie Lin"
       ],
@@ -6837,52 +6793,6 @@
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2908333792.jpg"
     },
     {
-      "id": "30291088",
-      "cid": "4458848405",
-      "title": "鬓边不是海棠红",
-      "aka": [
-        "Winter Begonia",
-        "灵魂知己 [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/30291088/",
-      "cover": "data/posters/30291088.jpg",
-      "year": "2020",
-      "mark_date": "2025-02-23",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "中国大陆"
-      ],
-      "genres": [
-        "剧情",
-        "爱情"
-      ],
-      "languages": [
-        "汉语普通话"
-      ],
-      "runtime": "45分钟",
-      "intro_raw": "2020-03-20(中国大陆) / 黄晓明 / 尹正 / 佘诗曼 / 米热 / 刘敏 / 李泽锋 / 金士杰 / 檀健次 / 唐曾 / 黄圣依 / 中国大陆 / 惠楷栋 / 孙兆一 / 王成欣 / 45分钟 / 剧情 / 爱情 / 渝州夜来 Zhou Yu / 水如天 Rutian Shui / 久任 Jiu Ren / 汉语普通话",
-      "people": [
-        "黄晓明",
-        "尹正",
-        "佘诗曼",
-        "米热",
-        "刘敏",
-        "李泽锋",
-        "金士杰",
-        "檀健次",
-        "唐曾",
-        "黄圣依",
-        "惠楷栋",
-        "孙兆一",
-        "王成欣",
-        "渝州夜来 Zhou Yu",
-        "水如天 Rutian Shui",
-        "久任 Jiu Ren"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2591919989.jpg"
-    },
-    {
       "id": "1428602",
       "cid": "4446523080",
       "title": "杀破狼",
@@ -7045,7 +6955,7 @@
         "汉语普通话"
       ],
       "runtime": "90分钟",
-      "intro_raw": "1992-10(中国大陆) / 贾林 / 魏宗万 / 孙飞虎 / 李颖 / 余忠 / 朱艺 / 中国大陆 / 张建亚 / 90分钟 / 剧情 / 儿童 / 喜剧 / 战争 / 张建亚 Jianya Zhang / 张乐平 / 汉语普通话",
+      "intro_raw": "1992-10(中国大陆) / 贾林 / 魏宗万 / 孙飞虎 / 李颖 / 余忠 / 朱艺 / 崔杰 / 董霖 / 果靖霖 / 胡荣华 / 中国大陆 / 张建亚 / 90分钟 / 剧情 / 儿童 / 喜剧 / 战争 / 张建亚 Jianya Zhang / 张乐平 / 汉语普通话",
       "people": [
         "贾林",
         "魏宗万",
@@ -7053,6 +6963,10 @@
         "李颖",
         "余忠",
         "朱艺",
+        "崔杰",
+        "董霖",
+        "果靖霖",
+        "胡荣华",
         "张建亚",
         "张建亚 Jianya Zhang",
         "张乐平"
@@ -8993,53 +8907,6 @@
       "cover_remote": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2890348151.jpg"
     },
     {
-      "id": "1294693",
-      "cid": "4192968806",
-      "title": "荆轲刺秦王",
-      "aka": [
-        "始皇帝暗杀",
-        "刺秦 [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1294693/",
-      "cover": "data/posters/1294693.jpg",
-      "year": "1998",
-      "mark_date": "2024-05-19",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "中国大陆",
-        "日本",
-        "法国"
-      ],
-      "genres": [
-        "剧情",
-        "历史",
-        "古装"
-      ],
-      "languages": [
-        "汉语普通话"
-      ],
-      "runtime": "162分钟",
-      "intro_raw": "1998-10-08(中国大陆) / 巩俐 / 张丰毅 / 李雪健 / 王志文 / 孙周 / 陈凯歌 / 潘长江 / 赵本山 / 丁海峰 / 周迅 / 中国大陆 / 日本 / 法国 / 陈凯歌 / 162分钟 / 169分钟(日本) / 剧情 / 历史 / 古装 / 陈凯歌 Kaige Chen / 王培公 Peigong Wang / 汉语普通话",
-      "people": [
-        "巩俐",
-        "张丰毅",
-        "李雪健",
-        "王志文",
-        "孙周",
-        "陈凯歌",
-        "潘长江",
-        "赵本山",
-        "丁海峰",
-        "周迅",
-        "陈凯歌",
-        "169分钟(日本)",
-        "陈凯歌 Kaige Chen",
-        "王培公 Peigong Wang"
-      ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2457792306.jpg"
-    },
-    {
       "id": "1298397",
       "cid": "4192968582",
       "title": "秦颂",
@@ -9700,7 +9567,7 @@
         "汉语普通话"
       ],
       "runtime": "95分钟",
-      "intro_raw": "1993-07-30(中国香港) / 李连杰 / 萧芳芳 / 李嘉欣 / 郭蔼明 / 元奎 / 郑少秋 / 计春华 / 中国香港 / 中国大陆 / 元奎 / 95分钟 / 喜剧 / 动作 / 武侠 / 古装 / 陈建忠 John Chan Kin-Chung / 刘镇伟 Jeffrey Lau / 粤语 / 汉语普通话",
+      "intro_raw": "1993-07-30(中国香港) / 李连杰 / 萧芳芳 / 李嘉欣 / 郭蔼明 / 元奎 / 郑少秋 / 计春华 / 于彦凯 / 中国香港 / 中国大陆 / 元奎 / 95分钟 / 喜剧 / 动作 / 武侠 / 古装 / 陈建忠 John Chan Kin-Chung / 刘镇伟 Jeffrey Lau / 粤语 / 汉语普通话",
       "people": [
         "李连杰",
         "萧芳芳",
@@ -9709,55 +9576,12 @@
         "元奎",
         "郑少秋",
         "计春华",
+        "于彦凯",
         "元奎",
         "陈建忠 John Chan Kin-Chung",
         "刘镇伟 Jeffrey Lau"
       ],
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2868270975.jpg"
-    },
-    {
-      "id": "1293607",
-      "cid": "4172560731",
-      "title": "算死草",
-      "aka": [
-        "整人状元(台)",
-        "Lawyer, Lawyer [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1293607/",
-      "cover": "data/posters/1293607.jpg",
-      "year": "1997",
-      "mark_date": "2024-04-28",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "中国香港"
-      ],
-      "genres": [
-        "喜剧",
-        "剧情"
-      ],
-      "languages": [
-        "粤语",
-        "英语"
-      ],
-      "runtime": "85 分钟",
-      "intro_raw": "1997-08-01 / 周星驰 / 葛民辉 / 莫文蔚 / 邱淑贞 / 林保怡 / 刘以达 / 黄伟文 / 罗家英 / 陈豪 / 张达明 / 中国香港 / 马伟豪 / 85 分钟 / 喜剧 / 剧情 / 马伟豪 Joe Ma / 黄浩华 Ho-Wa Wong / 粤语 / 英语",
-      "people": [
-        "周星驰",
-        "葛民辉",
-        "莫文蔚",
-        "邱淑贞",
-        "林保怡",
-        "刘以达",
-        "黄伟文",
-        "罗家英",
-        "陈豪",
-        "张达明",
-        "马伟豪",
-        "马伟豪 Joe Ma",
-        "黄浩华 Ho-Wa Wong"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2354806772.jpg"
     },
     {
       "id": "26985127",
@@ -11311,56 +11135,6 @@
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2923790148.jpg"
     },
     {
-      "id": "1923474",
-      "cid": "3622900304",
-      "title": "黄石的孩子",
-      "aka": [
-        "The Children of Huang Shi",
-        "黄石任务(台)",
-        "战火逃城(港) [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1923474/",
-      "cover": "data/posters/1923474.jpg",
-      "year": "2008",
-      "mark_date": "2022-12-30",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "澳大利亚",
-        "中国大陆",
-        "德国"
-      ],
-      "genres": [
-        "剧情",
-        "战争"
-      ],
-      "languages": [
-        "英语",
-        "汉语普通话",
-        "日语"
-      ],
-      "runtime": "125分钟",
-      "intro_raw": "2008-04-03(中国大陆) / 乔纳森·莱斯·梅耶斯 / 拉达·米切尔 / 周润发 / 杨紫琼 / 大卫·文翰 / 谢恩·布赖恩特 / Matt Walker / Guang Li / 高岛真一 / 金淑媛 / 澳大利亚 / 中国大陆 / 德国 / 罗杰·斯波蒂斯伍德 / 125分钟 / 118分钟(德国) / 黄石的孩子 / 剧情 / 战争 / Jane Hawksley / James MacManus / 英语 / 汉语普通话 / 日语",
-      "people": [
-        "乔纳森·莱斯·梅耶斯",
-        "拉达·米切尔",
-        "周润发",
-        "杨紫琼",
-        "大卫·文翰",
-        "谢恩·布赖恩特",
-        "Matt Walker",
-        "Guang Li",
-        "高岛真一",
-        "金淑媛",
-        "罗杰·斯波蒂斯伍德",
-        "118分钟(德国)",
-        "黄石的孩子",
-        "Jane Hawksley",
-        "James MacManus"
-      ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1235740035.jpg"
-    },
-    {
       "id": "35874150",
       "cid": "3581547507",
       "title": "爸爸的爸爸叫爷爷",
@@ -11867,7 +11641,7 @@
         "阿伦·索尔金 Aaron Sorkin",
         "本·麦兹里奇 Ben Mezrich"
       ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1076456356.jpg"
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2553756806.jpg"
     },
     {
       "id": "26761416",
@@ -13062,51 +12836,6 @@
         "Jim Uhls"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1910931622.jpg"
-    },
-    {
-      "id": "21937445",
-      "cid": "3235910388",
-      "title": "辩护人",
-      "aka": [
-        "변호인",
-        "逆权大状(港)",
-        "正义辩护人(台) [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/21937445/",
-      "cover": "data/posters/21937445.jpg",
-      "year": "2013",
-      "mark_date": "2022-02-12",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "韩国"
-      ],
-      "genres": [
-        "剧情"
-      ],
-      "languages": [
-        "韩语"
-      ],
-      "runtime": "127分钟",
-      "intro_raw": "2013-12-18(韩国) / 宋康昊 / 金迎爱 / 吴达洙 / 郭度沅 / 任时完 / 宋永彰 / 郑元中 / 赵敏基 / 李杭娜 / 李星民 / 韩国 / www.lawyersong.kr / 杨宇硕 / 127分钟 / 辩护人 / 剧情 / 杨宇硕 Woo-seok Yang / Yoon Hyeon-ho / 韩语",
-      "people": [
-        "宋康昊",
-        "金迎爱",
-        "吴达洙",
-        "郭度沅",
-        "任时完",
-        "宋永彰",
-        "郑元中",
-        "赵敏基",
-        "李杭娜",
-        "李星民",
-        "www.lawyersong.kr",
-        "杨宇硕",
-        "辩护人",
-        "杨宇硕 Woo-seok Yang",
-        "Yoon Hyeon-ho"
-      ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2158166535.jpg"
     },
     {
       "id": "1291828",
@@ -15162,98 +14891,6 @@
         "梵语"
       ],
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2326716876.jpg"
-    },
-    {
-      "id": "1793929",
-      "cid": "3223449815",
-      "title": "达拉斯买家俱乐部",
-      "aka": [
-        "Dallas Buyers Club",
-        "续命枭雄(港)",
-        "药命俱乐部(台) [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1793929/",
-      "cover": "data/posters/1793929.jpg",
-      "year": "2013",
-      "mark_date": "2022-02-05",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "美国"
-      ],
-      "genres": [
-        "剧情",
-        "传记",
-        "同性"
-      ],
-      "languages": [
-        "英语",
-        "日语"
-      ],
-      "runtime": "117分钟",
-      "intro_raw": "2013-09-07(多伦多电影节) / 2013-11-22(美国) / 马修·麦康纳 / 詹妮弗·加纳 / 杰瑞德·莱托 / 史蒂夫·扎恩 / 达拉斯·罗伯特斯 / 凯文·兰金 / 丹尼斯·欧哈拉 / 简·麦克尼尔 / 格里芬·邓恩 / 詹姆斯·杜蒙特 / 美国 / 让-马克·瓦雷 / 117分钟 / 达拉斯买家俱乐部 / 剧情 / 传记 / 同性 / Craig Borten / 梅丽莎·沃雷克 Melisa Wallack / 英语 / 日语",
-      "people": [
-        "马修·麦康纳",
-        "詹妮弗·加纳",
-        "杰瑞德·莱托",
-        "史蒂夫·扎恩",
-        "达拉斯·罗伯特斯",
-        "凯文·兰金",
-        "丹尼斯·欧哈拉",
-        "简·麦克尼尔",
-        "格里芬·邓恩",
-        "詹姆斯·杜蒙特",
-        "让-马克·瓦雷",
-        "达拉斯买家俱乐部",
-        "Craig Borten",
-        "梅丽莎·沃雷克 Melisa Wallack"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2166160837.jpg"
-    },
-    {
-      "id": "1291870",
-      "cid": "3223449756",
-      "title": "雨人",
-      "aka": [
-        "Rain Man",
-        "手足情未了(港)",
-        "手足情深 [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1291870/",
-      "cover": "data/posters/1291870.jpg",
-      "year": "1988",
-      "mark_date": "2022-02-05",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "美国"
-      ],
-      "genres": [
-        "剧情"
-      ],
-      "languages": [
-        "英语",
-        "意大利语"
-      ],
-      "runtime": "133分钟",
-      "intro_raw": "1988-12-16(美国) / 达斯汀·霍夫曼 / 汤姆·克鲁斯 / 瓦莱丽亚·戈利诺 / 邦妮·亨特 / 贝丝·格兰特 / 杰克·霍夫曼 / 克里斯·马尔基 / 杰拉尔德·R·莫伦 / 卢辛达·珍妮 / 拉尔夫·塞莫 / 美国 / 巴瑞·莱文森 / 1988-12-12 / 133分钟 / 雨人 / 剧情 / 罗纳德·巴斯 Ronald Bass / 巴里·莫罗 Barry Morrow / 英语 / 意大利语",
-      "people": [
-        "达斯汀·霍夫曼",
-        "汤姆·克鲁斯",
-        "瓦莱丽亚·戈利诺",
-        "邦妮·亨特",
-        "贝丝·格兰特",
-        "杰克·霍夫曼",
-        "克里斯·马尔基",
-        "杰拉尔德·R·莫伦",
-        "卢辛达·珍妮",
-        "拉尔夫·塞莫",
-        "巴瑞·莱文森",
-        "雨人",
-        "罗纳德·巴斯 Ronald Bass",
-        "巴里·莫罗 Barry Morrow"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2353324612.jpg"
     },
     {
       "id": "1291841",
